@@ -71,7 +71,7 @@ nav a.on{color:var(--ink);background:var(--silver)}
 .layer.l2 img{object-position:60% 30%}
 #fog{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:screen;opacity:.7;pointer-events:none}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(270deg,rgba(7,13,31,.8) 0%,rgba(7,13,31,.45) 34%,transparent 62%),radial-gradient(70% 60% at 50% 40%,transparent 40%,rgba(7,13,31,.5)),linear-gradient(transparent 70%,var(--ink));pointer-events:none}
-.hero-sub,.hero-line{text-shadow:0 2px 12px rgba(7,13,31,.9)}
+.hero-sub,.hero-line{text-shadow:0 2px 12px rgba(7,13,31,.95),0 0 28px rgba(7,13,31,.8)}
 .hero-copy{position:absolute;inset:0;display:grid;align-content:center;justify-items:end;padding:0 calc(var(--gutter) + 4vw);text-align:right;pointer-events:none}
 .hero-copy > *{pointer-events:auto}
 .hero-emblem{width:clamp(90px,10vw,140px);filter:drop-shadow(0 0 30px rgba(159,196,255,.35));animation:float 6s ease-in-out infinite}
@@ -96,7 +96,7 @@ nav a.on{color:var(--ink);background:var(--silver)}
 .story-grid h2{margin:14px 0 22px}
 .divider{width:min(420px,100%);margin:28px 0}
 .story-side{display:grid;justify-items:center;gap:16px}
-.selene-sprite{width:172px;height:192px;background:url("assets/web/sprite_selene_idle.webp") 0 0/1376px 192px no-repeat;animation:pip-wings 1.2s steps(8) infinite;transform:scale(1.4);transform-origin:bottom}
+.selene-sprite{width:172px;height:192px;background:url("assets/web/sprite_selene_idle.webp") 0 0/1376px 192px no-repeat;animation:pip-wings 1.2s steps(8) infinite;transform:scale(1.25)}
 .stat-row{display:flex;gap:36px;margin-top:34px}
 .stat b{display:block;font-family:var(--display);font-size:40px;color:var(--gold);line-height:1}
 .stat span{font-size:13px;color:var(--muted);letter-spacing:.08em}
@@ -133,6 +133,8 @@ nav a.on{color:var(--ink);background:var(--silver)}
 .char-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,13,31,.2),rgba(7,13,31,.85) 65%),linear-gradient(var(--ink),transparent 18%,transparent 82%,var(--ink))}
 .char-stage{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:calc(100svh - 260px)}
 .char-figure{position:relative;height:min(74svh,780px);display:grid;place-items:end center}
+/* soft moonlight behind the figure so dark characters (Nox, Kael) don't sink into the background */
+.char-figure::before{content:"";position:absolute;left:50%;bottom:8%;width:85%;aspect-ratio:1;translate:-50% 0;border-radius:50%;background:radial-gradient(circle,rgba(159,196,255,.22),rgba(159,196,255,.08) 45%,transparent 70%);pointer-events:none}
 .char-figure img{position:absolute;bottom:0;height:100%;width:auto;max-width:none;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5));opacity:0;transform:translateX(60px);transition:opacity .7s var(--ease),transform .9s var(--ease)}
 .char-figure img.on{opacity:1;transform:none}
 .char-figure img.out{opacity:0;transform:translateX(-60px)}
@@ -204,7 +206,7 @@ nav a.on{color:var(--ink);background:var(--silver)}
 .modal-close{position:absolute;top:-18px;right:-6px;width:44px;height:44px;border-radius:50%;background:var(--silver);color:var(--ink);font-size:22px;line-height:1;display:grid;place-items:center}
 
 /* ---------- Footer ---------- */
-footer{position:relative;padding:110px 0 40px;background:var(--ink) url("assets/web/footer_bg.webp") center/cover;text-align:center;overflow:hidden}
+footer{position:relative;padding:110px 0 40px;background:var(--ink) url("assets/web/footer_bg.webp") center 18%/cover;text-align:center;overflow:hidden}
 footer::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--ink),rgba(7,13,31,.4) 40%,rgba(7,13,31,.85))}
 footer .wrap{position:relative;display:grid;justify-items:center;gap:18px}
 footer img.emb{width:96px}
@@ -264,8 +266,15 @@ body.lock{overflow:hidden}
   .hero-ctas{justify-content:center}
   .story-grid,.relic-grid,.char-stage{grid-template-columns:1fr}
   .char-figure{height:52svh}
-  .char-info{grid-template-columns:1fr}
-  .card{width:160px}
+  .char-info{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .char-info .bars{margin-inline:auto;width:100%}
+  .card{width:180px}
+  /* phone: put the picker right under the figure instead of below the card */
+  #characters .wrap{display:flex;flex-direction:column}
+  .char-stage{display:contents}
+  .char-figure{order:1}
+  .char-picker{order:2;margin:14px 0 26px}
+  .char-info{order:3}
   .media-grid{grid-template-columns:1fr;grid-template-rows:none}
   .thumb.big{grid-row:auto;aspect-ratio:16/9}
   .world-shade{background:linear-gradient(transparent 20%,rgba(7,13,31,.92) 75%)}
@@ -282,7 +291,7 @@ body.lock{overflow:hidden}
 
 <div id="loader" role="status" aria-live="polite">
   <div class="loader-in">
-    <div class="loader-orb"><video src="assets/Video/video_loader.mp4" autoplay muted loop playsinline></video></div>
+    <div class="loader-orb"><video src="assets/Video/video_loader.mp4" poster="assets/web/brand_emblem.webp" autoplay muted loop playsinline></video></div>
     <div class="loader-name">LUMENVALE</div>
     <div class="loader-bar"><i id="loadBar"></i></div>
     <div class="loader-pct" id="loadPct">0%</div>  </div>
@@ -699,9 +708,9 @@ $$('video[autoplay]').forEach(v => { if (!v.closest('#loader')) vidIO.observe(v)
   };
 
   const updateDom = p => {
-    copy.style.opacity = Math.max(0, 1 - p * 2.4);
+    copy.style.opacity = Math.max(0, 1 - p * 4.5); // gone before the water reaches it (no ghost text)
     copy.style.transform = `translate3d(0, ${-p * 80}px, 0)`;
-    copy.style.visibility = p > .45 ? 'hidden' : '';
+    copy.style.visibility = p > .25 ? 'hidden' : '';
     pip.style.opacity = hint.style.opacity = Math.max(0, 1 - p * 4);
   };
 
@@ -799,6 +808,9 @@ void main(){
   vec3 refl=(ry>0.&&ry<1.)?scene(ruv):vec3(.1,.12,.2);
   float rl=luma(refl)*smoothstep(0.,.18,ry)*smoothstep(1.,.85,ry);   // no hard edge where the mirror runs out
   vec3 water=vec3(.09,.1,.16)+vec3(rl*.42,rl*.46,rl*.58)*(1.-smoothstep(0.,.55,d));
+  // the drowned scene itself stays faintly visible below the reflection (cold, desaturated)
+  float sl=luma(c);
+  water+=vec3(sl*.30,sl*.36,sl*.52)*smoothstep(.04,.3,d)*(1.-smoothstep(.5,1.1,d));
   water+=vec3(.025,.035,.06)*fbm(v*vec2(3.,14.)+vec2(t*.08,t*.03)); // slow light bands in deep water
   water+=step(.986,fract(v.y*150.+t*.15))*.03;                   // faint scan lines
   water+=(hash(small+floor(t*12.))-.5)*.035;                      // grain
@@ -983,7 +995,7 @@ void main(){
       scene.add(new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tex })));
       const fb = $('#panoFallback'); fb.style.transition = 'opacity .8s'; fb.style.opacity = 0; setTimeout(() => fb.remove(), 900);
     });
-    const size = () => { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+    const size = () => { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); cam.aspect = w / h; cam.fov = w < h ? 100 : 75; cam.updateProjectionMatrix(); }; // wider view on tall phone screens
     addEventListener('resize', size); size();
     let lon = 180, lat = 0, drag = false, px = 0, py = 0, run = false;
     host.addEventListener('pointerdown', e => { drag = true; px = e.clientX; py = e.clientY; host.setPointerCapture(e.pointerId); });
