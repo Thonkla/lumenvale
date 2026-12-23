@@ -1,5 +1,4 @@
-# Source and working files that the live site does not use
-assets/images/
+# Working files that the live site does not use
 assets/_unused/
 tools/
 asset-prompts.txt
