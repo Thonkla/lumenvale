@@ -1,0 +1,380 @@
+LUMENVALE: Archive of the Drowned Moon
+ไฟล์ prompt สำหรับ gen asset (copy ทีละย่อหน้า ทุก prompt ครบในตัวแล้ว)
+- บรรทัดชื่อไฟล์ = ตั้งชื่อไฟล์ตามนี้ แล้ววางในโฟลเดอร์ที่หัวข้อบอก
+- บรรทัด [Flow] = ตั้งค่าใน Flow ตามนี้ (ประเภท | สัดส่วน | โมเดล | ระดับการคิด | จำนวนภาพ)
+  ข้อความในวงเล็บท้ายบรรทัดเป็นหมายเหตุ ไม่ต้อง copy
+- ย่อหน้าถัดไป = copy ทั้งย่อหน้าไปวางในเครื่องมือ gen ได้เลย
+- ภาพ: Midjourney / GPT Image / Flux / Leonardo   วิดีโอ: Runway / Kling / Veo
+  เพลง: Suno / Udio (เปิด Instrumental)   เสียง: ElevenLabs Sound Effects
+
+
+-------------------------
+เนื้อเรื่อง (อ่านอย่างเดียว ไม่ต้อง gen)
+-------------------------
+
+Lumenvale คือนครลอยฟ้าที่สร้างบนเศษดวงจันทร์ซึ่งจมลงในทะเลเมฆ
+กลางเมืองมีหอสมุดเกลียวขนาดยักษ์ เก็บ "ความทรงจำของแสง" ไว้ในโคมเงิน
+คืนหนึ่งโคมทั้งหมดดับลง ผู้เล่นรับบท Archivist ที่ต้องรวบรวมผู้พิทักษ์ 5 คน
+และนกฮูกคู่หู Pip เพื่อออกตามหาแสงที่หายไปทั่วสี่ย่านของเมือง
+ย่าน: The Spiral Library, Sky Harbor, Mirror Lake, Lantern Market
+
+
+-------------------------
+ตัวละคร A: Selene (ผู้ถือโคมเงิน ตัวเอกหญิง)   โฟลเดอร์: assets/characters/
+-------------------------
+
+char_selene_cutout.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x4   (ภาพจริงต้องการ 1600x2400 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Full body character design sheet of a single character. Character: an original young woman archivist, about 19 years old, long straight silver hair with a single braid tied by a gold ribbon, calm pale blue eyes, slender build, wearing a layered navy and white scholar robe with silver moon-phase embroidery along the hem, a short navy cape, fingerless gloves, holding an ornate silver lantern that glows soft gold, a few loose book pages floating around her. Pose: standing in a three-quarter view with a confident gentle expression. Show the entire body from head to toe, centered, clean readable silhouette, even studio lighting. Aspect ratio 3:4. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_selene_full.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2048x2048)
+Key art illustration of a single character. Character: an original young woman archivist, about 19 years old, long straight silver hair with a single braid tied by a gold ribbon, calm pale blue eyes, slender build, wearing a layered navy and white scholar robe with silver moon-phase embroidery along the hem, a short navy cape, fingerless gloves, holding an ornate silver lantern that glows soft gold, a few loose book pages floating around her. Scene: standing on a moonlit marble balcony above a sea of clouds, wind lifting her cape and braid, the lantern lighting her face from below, a giant cracked moon fragment in the sky behind her, cinematic composition with the character on the right third of the frame. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_selene_card.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 900x1350 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้)
+Vertical character card portrait, waist-up. Character: an original young woman archivist, about 19 years old, long straight silver hair with a single braid tied by a gold ribbon, calm pale blue eyes, slender build, wearing a layered navy and white scholar robe with silver moon-phase embroidery along the hem, a short navy cape, fingerless gloves, holding an ornate silver lantern that glows soft gold, a few loose book pages floating around her. Pose: holding the lantern near her chest and looking slightly toward the viewer, soft bokeh of floating lanterns behind her. Leave the bottom 20 percent of the image as calm dark empty space for UI text. Aspect ratio 3:4. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_selene_icon.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 512x512)
+Head and shoulders close-up portrait, face centered, readable at small size, high contrast face. Character: an original young woman archivist, about 19 years old, long straight silver hair with a single braid tied by a gold ribbon, calm pale blue eyes, slender build, wearing a layered navy and white scholar robe with silver moon-phase embroidery along the hem, a short navy cape, fingerless gloves, holding an ornate silver lantern that glows soft gold, a few loose book pages floating around her. Background: plain soft deep navy. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+ตัวละคร B: Kael (นักดาบเงาจันทร์ ตัวเอกชาย)   โฟลเดอร์: assets/characters/
+-------------------------
+
+char_kael_cutout.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x4   (ภาพจริงต้องการ 1600x2400 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Full body character design sheet of a single character. Character: an original young male swordsman, about 22 years old, short messy black hair with one silver streak, sharp gold eyes, athletic build, wearing a dark navy long coat with a high collar, a silver shoulder guard on the left shoulder only, leather belts and straps, holding a long thin curved sword whose edge glows pale blue like moonlight. Pose: in a battle-ready stance with coat tails flowing. Show the entire body from head to toe, centered, clean readable silhouette, even studio lighting. Aspect ratio 3:4. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_kael_full.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2048x2048)
+Key art illustration of a single character. Character: an original young male swordsman, about 22 years old, short messy black hair with one silver streak, sharp gold eyes, athletic build, wearing a dark navy long coat with a high collar, a silver shoulder guard on the left shoulder only, leather belts and straps, holding a long thin curved sword whose edge glows pale blue like moonlight. Scene: mid-slash with a crescent arc of blue light trailing the sword, standing on a rooftop of a floating city at night, shattered roof tiles flying, dynamic diagonal composition with the character on the left third of the frame. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_kael_card.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 900x1350 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้)
+Vertical character card portrait, waist-up. Character: an original young male swordsman, about 22 years old, short messy black hair with one silver streak, sharp gold eyes, athletic build, wearing a dark navy long coat with a high collar, a silver shoulder guard on the left shoulder only, leather belts and straps, holding a long thin curved sword whose edge glows pale blue like moonlight. Pose: resting the sword on his shoulder with a slight smirk, a large moon behind him. Leave the bottom 20 percent of the image as calm dark empty space for UI text. Aspect ratio 3:4. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_kael_icon.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 512x512)
+Head and shoulders close-up portrait, face centered, readable at small size, high contrast face. Character: an original young male swordsman, about 22 years old, short messy black hair with one silver streak, sharp gold eyes, athletic build, wearing a dark navy long coat with a high collar, a silver shoulder guard on the left shoulder only, leather belts and straps, holding a long thin curved sword whose edge glows pale blue like moonlight. Background: plain soft deep navy. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+ตัวละคร C: Mira (นักเล่นแร่แปรธาตุแห่งดวงดาว)   โฟลเดอร์: assets/characters/
+-------------------------
+
+char_mira_cutout.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x4   (ภาพจริงต้องการ 1600x2400 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Full body character design sheet of a single character. Character: an original cheerful girl alchemist, about 16 years old, short wavy honey-blonde bob hair with star-shaped hairpins, big amber eyes, petite build, wearing an oversized cream lab coat over a navy dress, many small glass vials on her belt glowing in soft colors, round brass goggles on her head, holding a swirling glowing flask. Pose: in a playful pose with one leg raised. Show the entire body from head to toe, centered, clean readable silhouette, even studio lighting. Aspect ratio 3:4. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_mira_full.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2048x2048)
+Key art illustration of a single character. Character: an original cheerful girl alchemist, about 16 years old, short wavy honey-blonde bob hair with star-shaped hairpins, big amber eyes, petite build, wearing an oversized cream lab coat over a navy dress, many small glass vials on her belt glowing in soft colors, round brass goggles on her head, holding a swirling glowing flask. Scene: inside a cluttered circular observatory laboratory with brass telescopes and star charts, a small burst of sparkling star dust coming from her flask, warm lantern light mixed with moonlight from a dome window. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_mira_card.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 900x1350 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้)
+Vertical character card portrait, waist-up. Character: an original cheerful girl alchemist, about 16 years old, short wavy honey-blonde bob hair with star-shaped hairpins, big amber eyes, petite build, wearing an oversized cream lab coat over a navy dress, many small glass vials on her belt glowing in soft colors, round brass goggles on her head, holding a swirling glowing flask. Pose: winking and holding the flask up to the light. Leave the bottom 20 percent of the image as calm dark empty space for UI text. Aspect ratio 3:4. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_mira_icon.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 512x512)
+Head and shoulders close-up portrait, face centered, readable at small size, high contrast face. Character: an original cheerful girl alchemist, about 16 years old, short wavy honey-blonde bob hair with star-shaped hairpins, big amber eyes, petite build, wearing an oversized cream lab coat over a navy dress, many small glass vials on her belt glowing in soft colors, round brass goggles on her head, holding a swirling glowing flask. Background: plain soft deep navy. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+ตัวละคร D: Orren (อัศวินผู้พิทักษ์หอสมุด)   โฟลเดอร์: assets/characters/
+-------------------------
+
+char_orren_cutout.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x4   (ภาพจริงต้องการ 1600x2400 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Full body character design sheet of a single character. Character: an original tall stoic knight, about 35 years old, broad build, short grey beard, a scar across one eyebrow, wearing heavy silver plate armor engraved with book and moon motifs, a navy tabard, carrying a huge tower shield shaped like a closed book. Pose: standing firm in a front view with a calm protective expression. Show the entire body from head to toe, centered, clean readable silhouette, even studio lighting. Aspect ratio 3:4. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_orren_full.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2048x2048)
+Key art illustration of a single character. Character: an original tall stoic knight, about 35 years old, broad build, short grey beard, a scar across one eyebrow, wearing heavy silver plate armor engraved with book and moon motifs, a navy tabard, carrying a huge tower shield shaped like a closed book. Scene: guarding a giant library gate at night with the shield planted in the ground, endless bookshelves rising behind him into darkness, rays of moonlight from high windows, heroic low-angle view. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_orren_card.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 900x1350 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้)
+Vertical character card portrait, waist-up. Character: an original tall stoic knight, about 35 years old, broad build, short grey beard, a scar across one eyebrow, wearing heavy silver plate armor engraved with book and moon motifs, a navy tabard, carrying a huge tower shield shaped like a closed book. Pose: with the edge of the shield visible and a serious gaze. Leave the bottom 20 percent of the image as calm dark empty space for UI text. Aspect ratio 3:4. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_orren_icon.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 512x512)
+Head and shoulders close-up portrait, face centered, readable at small size, high contrast face. Character: an original tall stoic knight, about 35 years old, broad build, short grey beard, a scar across one eyebrow, wearing heavy silver plate armor engraved with book and moon motifs, a navy tabard, carrying a huge tower shield shaped like a closed book. Background: plain soft deep navy. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+ตัวละคร E: Nox (นักเวทเงาผู้ลึกลับ)   โฟลเดอร์: assets/characters/
+-------------------------
+
+char_nox_cutout.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x4   (ภาพจริงต้องการ 1600x2400 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Full body character design sheet of a single character. Character: an original mysterious mage of ambiguous gender, long dark indigo hair partly covering one eye, pale skin, one silver eye and one gold eye, wearing a flowing black and navy robe whose torn edges dissolve into ink smoke, a floating ring of small silver keys orbiting the waist. Pose: with one hand raised casting a sigil made of thin lines of light. Show the entire body from head to toe, centered, clean readable silhouette, even studio lighting. Aspect ratio 3:4. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_nox_full.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2048x2048)
+Key art illustration of a single character. Character: an original mysterious mage of ambiguous gender, long dark indigo hair partly covering one eye, pale skin, one silver eye and one gold eye, wearing a flowing black and navy robe whose torn edges dissolve into ink smoke, a floating ring of small silver keys orbiting the waist. Scene: floating above a dark mirror-like lake, the moon's reflection breaking into ripples, glowing sigil circles under the feet, eerie calm atmosphere. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_nox_card.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 900x1350 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้)
+Vertical character card portrait, waist-up. Character: an original mysterious mage of ambiguous gender, long dark indigo hair partly covering one eye, pale skin, one silver eye and one gold eye, wearing a flowing black and navy robe whose torn edges dissolve into ink smoke, a floating ring of small silver keys orbiting the waist. Pose: with a faint smile and the silver keys orbiting around. Leave the bottom 20 percent of the image as calm dark empty space for UI text. Aspect ratio 3:4. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_nox_icon.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 512x512)
+Head and shoulders close-up portrait, face centered, readable at small size, high contrast face. Character: an original mysterious mage of ambiguous gender, long dark indigo hair partly covering one eye, pale skin, one silver eye and one gold eye, wearing a flowing black and navy robe whose torn edges dissolve into ink smoke, a floating ring of small silver keys orbiting the waist. Background: plain soft deep navy. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+ตัวละคร F: Pip (นกฮูกคู่หู มาสคอต)   โฟลเดอร์: assets/characters/
+-------------------------
+
+char_pip_cutout.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 1600x1600; ได้พื้นเขียว ผมลบพื้นให้)
+Full body mascot design of an original cute mascot creature: a small round owl with silver-white feathers, oversized round gold eyes, a tiny glowing lantern hanging from its tail feather, a little scholar cap tilted on its head, chibi proportions, happy expression. Centered, whole body visible. Aspect ratio 1:1. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+char_pip_icon.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 512x512)
+Close-up of the face of an original cute mascot creature: a small round owl with silver-white feathers, oversized round gold eyes, a tiny glowing lantern hanging from its tail feather, a little scholar cap tilted on its head, chibi proportions, happy expression. Centered. Background: plain soft deep navy. Aspect ratio 1:1. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+Sprite sheet   โฟลเดอร์: assets/sprites/
+-------------------------
+
+sprite_pip_fly.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 2048x256 (8:1) ให้ gen ที่ 16:9 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Game sprite sheet of an original cute mascot creature: a small round owl with silver-white feathers, oversized round gold eyes, a tiny glowing lantern hanging from its tail feather, a little scholar cap tilted on its head, chibi proportions, happy expression, flying loop animation seen from the side facing right. Exactly 8 frames arranged in a grid of 4 columns and 2 rows read left to right then top to bottom, each frame an equal square cell, the owl the same size and position in every frame, wings move from up to down and back up across the 8 frames, flat clean shading, no grid lines, no borders between frames. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+sprite_selene_idle.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 2048x256 (8:1) ให้ gen ที่ 16:9 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Game sprite sheet of a chibi version of an original young woman archivist with long silver hair in a braid tied by a gold ribbon, navy and white scholar robe and a glowing silver lantern, idle breathing animation in front view. Exactly 8 frames arranged in a grid of 4 columns and 2 rows read left to right then top to bottom, each frame an equal square cell, same size and position in every frame, gentle up and down bobbing and lantern flicker, no grid lines, no borders between frames. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+ฉาก Parallax hero (5 ชั้นซ้อนกัน)   โฟลเดอร์: assets/scenes/
+-------------------------
+
+scene_hero_L1_sky.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 3840x2160)
+Wide night sky background only: deep navy gradient turning pale blue near the horizon, a huge cracked moon in the upper right with a soft glow, scattered stars, thin wispy clouds. No buildings, no land, nothing in the foreground. Aspect ratio 16:9. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_hero_L2_farcity.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 3840x2160; ได้พื้นเขียว ผมลบพื้นให้)
+Isolated parallax layer: distant silhouette of a floating fantasy city built on moon rock fragments, slender silver spires and domes with tiny warm gold windows, placed in the lower middle of the frame, hazy atmospheric perspective. Everything above and around the city is empty. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_hero_L3_clouds.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 3840x2160; ได้พื้นเขียว ผมลบพื้นให้)
+Isolated parallax layer: a sea of soft moonlit clouds filling only the bottom 40 percent of the frame, fluffy layered shapes with silver highlights. The top 60 percent is empty. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_hero_L4_midisland.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 3840x2160; ได้พื้นเขียว ผมลบพื้นให้)
+Isolated parallax layer: one medium-distance floating rock island on the left side of the frame holding a ruined marble library tower, hanging chains, thin waterfalls of light falling down, small hanging lanterns. Everything else is empty. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_hero_L5_foreground.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 3840x2160; ได้พื้นเขียว ผมลบพื้นให้)
+Isolated parallax layer: close foreground silhouettes only, a dark marble balcony railing along the bottom edge and a hanging ivy branch with an unlit lantern in the top left corner, slightly blurred depth of field. The center of the frame is empty. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+ฉากพื้นหลังแต่ละ section   โฟลเดอร์: assets/scenes/
+-------------------------
+
+scene_world_library.jpg
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2560x1440)
+Wide environment illustration: interior of an enormous circular library carved inside a moon fragment, spiral bookshelves rising many floors, floating silver lanterns, a central beam of moonlight hitting a round reading platform, tiny human figures for scale. Aspect ratio 16:9. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_world_harbor.jpg
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2560x1440)
+Wide environment illustration: a sky harbor at the edge of a floating city, airships with silver sail-like wings docked at wooden piers, strings of lanterns, a sea of clouds below, twilight sky. Aspect ratio 16:9. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_world_lake.jpg
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2560x1440)
+Wide environment illustration: a still black mirror lake inside a crater on a moon fragment, the giant moon reflected perfectly in the water, ruined stone arches standing in the shallow water, low mist, serene mood. Aspect ratio 16:9. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_world_market.jpg
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2560x1440)
+Wide environment illustration: a night market street in a floating city, stalls selling glowing glass lanterns and old books, stairs and bridges stacked vertically, warm gold light against cool blue shadows, lively crowd, no readable signs. Aspect ratio 16:9. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_loader_bg.jpg
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ขนาดสุดท้าย 1920x1080)
+Minimal background: dark navy with a faint silver moon circle in the center and a subtle paper texture, very low detail, lots of empty space. Aspect ratio 16:9. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+scene_footer_bg.jpg
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ภาพจริงต้องการ 2560x900 (64:25) ให้ gen ที่ 16:9 แล้วส่งมา ผม crop ให้)
+Wide dark panoramic strip of night clouds with tiny distant city lights, very dark and low contrast so white text on top stays readable. Aspect ratio 16:9. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+ฉาก Panorama 360°   โฟลเดอร์: assets/scenes/
+-------------------------
+
+scene_pano_observatory.jpg
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 4096x2048 (2:1) ให้ gen ที่ 16:9 แล้วส่งมา ผม crop ให้)
+360 degree equirectangular panorama with perfectly seamless left and right edges: interior of a round moonlit observatory room, a brass telescope in the center, star maps on the curved walls, bookshelves, a large dome window showing a cracked moon, hanging lanterns, eye-level camera, correct equirectangular distortion, no visible seam.  Aspect ratio 16:9. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+หมายเหตุ: Flow ทำภาพ 360 ที่ต่อขอบได้ไม่เนียน ถ้ามีเวลาให้ copy prompt เดียวกันไปใช้ใน Blockade Labs Skybox AI แทน
+
+
+-------------------------
+แบรนด์   โฟลเดอร์: assets/brand/
+-------------------------
+
+brand_emblem.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: สูง | x2   (ขนาดสุดท้าย 2048x2048; ได้พื้นเขียว ผมลบพื้นให้)
+Original fantasy game emblem: a crescent moon cradling an open book with a small lantern flame floating above the book, symmetrical ornamental silver metal with subtle gold inlay, bevelled edges, soft glow, centered. No text. Aspect ratio 1:1. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+brand_favicon.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ขนาดสุดท้าย 512x512; ได้พื้นเขียว ผมลบพื้นให้)
+Simple flat app icon of a crescent moon holding an open book, only two colors silver and gold, bold simple shapes readable at 32 pixels, centered. No text. Aspect ratio 1:1. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+brand_logo_full.png
+(ไม่ต้อง gen: ผมจะประกอบให้จาก brand_emblem.png + คำว่า LUMENVALE ด้วยฟอนต์ Cinzel)
+
+
+-------------------------
+UI   โฟลเดอร์: assets/ui/
+-------------------------
+
+ui_button_frame.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ภาพจริงต้องการ 1200x300 (4:1) ให้ gen ที่ 16:9 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Ornate horizontal game UI button frame seen flat from the front: thin silver filigree border with small moon ornaments at both ends, dark navy semi-transparent center left completely empty. No text. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+ui_panel_frame.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ภาพจริงต้องการ 1600x1000 (8:5) ให้ gen ที่ 16:9 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Game UI dialog panel frame seen flat from the front: rectangle with silver ornamental corners shaped like moon phases, thin double-line border, empty dark navy translucent center. No text. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+ui_coin_front.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ขนาดสุดท้าย 1024x1024; ได้พื้นเขียว ผมลบพื้นให้)
+Shiny silver game coin, front face embossed with a crescent moon and open book emblem, rim decorated with small star dots, perfectly circular, viewed straight from the front, soft studio lighting. Aspect ratio 1:1. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+ui_coin_back.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ขนาดสุดท้าย 1024x1024; ได้พื้นเขียว ผมลบพื้นให้)
+Shiny silver game coin, back face embossed with a lantern inside a laurel wreath, rim decorated with small star dots, perfectly circular, viewed straight from the front, soft studio lighting. Aspect ratio 1:1. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+ui_divider.png
+[Flow] รูปภาพ | 16:9 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ภาพจริงต้องการ 2000x120 (50:3) ให้ gen ที่ 16:9 แล้วส่งมา ผม crop ให้; ได้พื้นเขียว ผมลบพื้นให้)
+Thin horizontal ornamental divider line in silver with a small crescent moon in the center, fading out to nothing at both ends. Aspect ratio 16:9. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+ui_scroll_hint.png
+[Flow] รูปภาพ | 1:1 | Nano Banana 2.1 | คิด: ปานกลาง | x2   (ขนาดสุดท้าย 256x256; ได้พื้นเขียว ผมลบพื้นให้)
+Minimal flat silver icon of a small lantern with a downward chevron arrow below it, centered. Aspect ratio 1:1. Background: one flat solid pure chroma-key green (#00FF00) filling the entire background, no shadows, no gradient, no floor, no green tones on the subject itself, clean sharp edges around the subject. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+ui_card_back.png
+[Flow] รูปภาพ | 3:4 | Nano Banana 2.1 | คิด: สูง | x2   (ภาพจริงต้องการ 900x1350 (2:3) ให้ gen ที่ 3:4 แล้วส่งมา ผม crop ให้)
+Back side of a fantasy character card: dark navy with a silver geometric moon-phase pattern, a crescent moon and open book emblem in the center, ornate silver border, perfectly symmetrical. No text. Aspect ratio 3:4. Art style: original anime-inspired fantasy game key art, painterly cel shading with soft rim light, moonlit color palette of deep navy (#0B1530), silver (#C9D2E3), pale moon blue (#9FC4FF) and one warm accent of lantern gold (#E8B65A), floating dust motes, gentle volumetric fog, crisp clean linework, very high detail, cohesive premium game promotional illustration. Avoid: any text, letters, numbers, watermark, signature, logos of existing brands, extra fingers, deformed hands, blurry or low resolution, jpeg artifacts, cropped head or feet, duplicated body parts, oversaturated colors, purple neon glow, photorealistic skin, any existing copyrighted character.
+
+
+-------------------------
+วิดีโอ   โฟลเดอร์: assets/video/   (อัปโหลดภาพที่ระบุเป็นภาพตั้งต้น)
+-------------------------
+
+video_hero_loop.mp4
+[Flow] วิดีโอ | 16:9 | Frames to Video อัปโหลด scene_hero_L1_sky.png | x2   (ยาว 8 วิ; ต้อง loop)
+Use the uploaded image scene_hero_L1_sky.png as the first frame. Slow cinematic camera push-in across a sea of moonlit clouds toward a floating city of silver spires, glowing lanterns gently drifting upward, clouds slowly rolling, a cracked moon glowing in the sky, calm and majestic, no people, no cuts. Aspect ratio 16:9, 8 seconds, seamless loop where the last frame matches the first frame. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_loader.mp4
+[Flow] วิดีโอ | 16:9 | Text to Video | x2   (ยาว 3 วิ; ต้อง loop; ต้องการ 720x720 ผม crop ให้)
+A small silver lantern centered on a plain dark navy background, its flame flickering softly while a thin ring of light slowly rotates around it, minimal. Aspect ratio 16:9, 3 seconds, seamless loop where the last frame matches the first frame. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_teaser_1_selene.mp4
+[Flow] วิดีโอ | 16:9 | Frames to Video อัปโหลด char_selene_full.png | x2   (ยาว 5 วิ)
+Use the uploaded image char_selene_full.png as the first frame. The silver-haired archivist girl slowly lifts her glowing lantern, light bursts outward and illuminates floating book pages, wind moves her hair and cape, slow motion. Aspect ratio 16:9, 5 seconds. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_teaser_2_kael.mp4
+[Flow] วิดีโอ | 16:9 | Frames to Video อัปโหลด char_kael_full.png | x2   (ยาว 5 วิ)
+Use the uploaded image char_kael_full.png as the first frame. The black-haired swordsman draws his sword, a crescent arc of blue moonlight sweeps across the frame, debris floats in the air, dramatic slow motion. Aspect ratio 16:9, 5 seconds. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_teaser_3_emblem.mp4
+[Flow] วิดีโอ | 16:9 | Frames to Video อัปโหลด brand_emblem.png | x2   (ยาว 5 วิ)
+Use the uploaded image brand_emblem.png as the first frame. Swirling silver dust and golden lantern sparks gather in the center of a dark navy background and form the crescent moon and open book emblem, which then glows gently. Aspect ratio 16:9, 5 seconds. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_char_selene_idle.mp4
+[Flow] วิดีโอ | 9:16 | Frames to Video อัปโหลด char_selene_card.png | x2   (ยาว 4 วิ; ต้อง loop; ต้องการ 1080x1620 ผม crop ให้)
+Use the uploaded image char_selene_card.png as the first frame. Subtle living portrait animation: the character breathes softly and blinks once, hair and clothing sway gently in a light wind, background particles drift slowly, camera completely still. Aspect ratio 9:16, 4 seconds, seamless loop where the last frame matches the first frame. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_char_kael_idle.mp4
+[Flow] วิดีโอ | 9:16 | Frames to Video อัปโหลด char_kael_card.png | x2   (ยาว 4 วิ; ต้อง loop; ต้องการ 1080x1620 ผม crop ให้)
+Use the uploaded image char_kael_card.png as the first frame. Subtle living portrait animation: the character breathes softly and blinks once, hair and clothing sway gently in a light wind, background particles drift slowly, camera completely still. Aspect ratio 9:16, 4 seconds, seamless loop where the last frame matches the first frame. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_char_mira_idle.mp4
+[Flow] วิดีโอ | 9:16 | Frames to Video อัปโหลด char_mira_card.png | x2   (ยาว 4 วิ; ต้อง loop; ต้องการ 1080x1620 ผม crop ให้)
+Use the uploaded image char_mira_card.png as the first frame. Subtle living portrait animation: the character breathes softly and blinks once, hair and clothing sway gently in a light wind, background particles drift slowly, camera completely still. Aspect ratio 9:16, 4 seconds, seamless loop where the last frame matches the first frame. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_char_orren_idle.mp4
+[Flow] วิดีโอ | 9:16 | Frames to Video อัปโหลด char_orren_card.png | x2   (ยาว 4 วิ; ต้อง loop; ต้องการ 1080x1620 ผม crop ให้)
+Use the uploaded image char_orren_card.png as the first frame. Subtle living portrait animation: the character breathes softly and blinks once, hair and clothing sway gently in a light wind, background particles drift slowly, camera completely still. Aspect ratio 9:16, 4 seconds, seamless loop where the last frame matches the first frame. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+video_char_nox_idle.mp4
+[Flow] วิดีโอ | 9:16 | Frames to Video อัปโหลด char_nox_card.png | x2   (ยาว 4 วิ; ต้อง loop; ต้องการ 1080x1620 ผม crop ให้)
+Use the uploaded image char_nox_card.png as the first frame. Subtle living portrait animation: the character breathes softly and blinks once, hair and clothing sway gently in a light wind, background particles drift slowly, camera completely still. Aspect ratio 9:16, 4 seconds, seamless loop where the last frame matches the first frame. Visual style: original anime-inspired fantasy, painterly cel shading, moonlit palette of deep navy, silver, pale moon blue and warm lantern gold, soft volumetric fog, floating dust motes, smooth cinematic motion, 24 fps, no text, no watermark, no logos, no camera shake, no flicker, no morphing faces.
+
+
+-------------------------
+เพลง   โฟลเดอร์: assets/audio/   (Suno / Udio เปิดโหมด Instrumental)
+-------------------------
+
+bgm_main_theme.mp3
+[Suno / Udio] เปิด Instrumental (ไม่ใช่ Flow)
+Instrumental orchestral fantasy main theme, 80 bpm, about 2 minutes 30 seconds. Opens with a delicate celesta and harp motif, builds into warm sweeping strings, a solo cello melody and a soft wordless choir, hopeful and nostalgic like discovering a hidden library in the sky at night, ends softly by returning to the opening celesta motif. No vocals, no lyrics.
+
+bgm_site_ambient_loop.mp3
+[Suno / Udio] เปิด Instrumental (ไม่ใช่ Flow)
+Instrumental calm ambient background music for a website, 70 bpm, about 1 minute 30 seconds, seamless loop. Soft music box melody over airy synth pads and distant wind chimes, peaceful moonlit night mood, no drums, no sudden changes. No vocals, no lyrics.
+
+bgm_character_select.mp3
+[Suno / Udio] เปิด Instrumental (ไม่ใช่ Flow)
+Instrumental light orchestral character selection music, 110 bpm, about 1 minute, loopable. Playful pizzicato strings and flute melody with light hand percussion, curious and adventurous mood. No vocals, no lyrics.
+
+bgm_battle_teaser.mp3
+[Suno / Udio] เปิด Instrumental (ไม่ใช่ Flow)
+Instrumental epic orchestral trailer music, 140 bpm, about 1 minute. Driving staccato strings, powerful taiko drums and a heroic brass melody, tension rises steadily then ends with one big hit followed by silence. No vocals, no lyrics.
+
+
+-------------------------
+เสียงเอฟเฟกต์   โฟลเดอร์: assets/audio/   (ElevenLabs Sound Effects)
+-------------------------
+
+sfx_hover.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+Soft short magical chime with a light glassy tinkle, subtle fantasy game UI hover sound, 0.3 seconds, no music.
+
+sfx_click.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+Crisp soft button click with a tiny bell resonance, fantasy game UI click, 0.4 seconds, no music.
+
+sfx_modal_open.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+Gentle rising whoosh with sparkling shimmer, a magical window opening, 0.8 seconds, no music.
+
+sfx_modal_close.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+Soft falling reverse shimmer whoosh, a magical window closing, 0.6 seconds, no music.
+
+sfx_page_turn.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+Old parchment page turning with a faint magical sparkle, 0.7 seconds, no music.
+
+sfx_char_select.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+Short heroic brass and choir sting with sparkle, a character has been chosen in a fantasy game, 1.2 seconds.
+
+sfx_coin.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+Bright metallic silver coin spinning and ringing, 0.5 seconds, no music.
+
+sfx_loader_done.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+A lantern igniting with a soft whoosh followed by a warm gentle bell, 1.5 seconds, no music.
+
+sfx_ambience_wind.mp3
+[ElevenLabs Sound Effects] ใส่ความยาวตามที่ระบุใน prompt
+Gentle high-altitude wind with distant soft wind chimes, calm night, 30 seconds, seamless loop, no music.
+
+
+-------------------------
+Checklist
+-------------------------
+
+[ ] ตัวละคร A-E ตัวละ 4 ไฟล์ (20)   [ ] Pip 2 ไฟล์   [ ] sprite 2
+[ ] parallax 5   [ ] ฉาก section 4 + loader + footer   [ ] panorama 1
+[ ] emblem + favicon   [ ] UI 7   [ ] วิดีโอ 10   [ ] เพลง 4   [ ] เสียง 9

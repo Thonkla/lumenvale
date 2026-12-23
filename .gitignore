@@ -1,8 +1,8 @@
-# Working files that the live site does not use
+# Originals and leftovers that nothing uses
 assets/_unused/
-tools/
-asset-prompts.txt
-.claude/
+
+# Personal Claude settings (launch.json is shared)
+.claude/settings.local.json
 
 # OS clutter
 Thumbs.db
